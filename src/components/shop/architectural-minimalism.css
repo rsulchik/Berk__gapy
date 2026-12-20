@@ -715,6 +715,12 @@
     border-bottom: 1px solid #eceae7;
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
+    transition: transform .26s ease, box-shadow .26s ease;
+  }
+
+  .shop--architectural .shop-header.shop-header--mobile-hidden {
+    transform: translateY(-100%);
+    pointer-events: none;
   }
 
   .shop--architectural .shop-header-row { display: none; }

@@ -71,8 +71,10 @@ export function Storefront({
   const [panel, setPanel] = useState<Panel | null>(null);
   const [product, setProduct] = useState<Product | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [mobileHeaderHidden, setMobileHeaderHidden] = useState(false);
   const mainRef = useRef<HTMLElement>(null);
   const headerRef = useRef<HTMLElement>(null);
+  const lastScrollY = useRef(0);
   const previousFocus = useRef<HTMLElement | null>(null);
   const switchingDialog = useRef(false);
 
@@ -101,6 +103,29 @@ export function Storefront({
     };
   }, []);
 
+  useEffect(() => {
+    const media = window.matchMedia("(max-width: 760px)");
+    lastScrollY.current = window.scrollY;
+
+    function onScroll() {
+      if (!media.matches || menuOpen) {
+        setMobileHeaderHidden(false);
+        lastScrollY.current = window.scrollY;
+        return;
+      }
+
+      const currentY = window.scrollY;
+      const delta = currentY - lastScrollY.current;
+      if (Math.abs(delta) < 6) return;
+
+      setMobileHeaderHidden(currentY > 12 && delta > 0);
+      lastScrollY.current = currentY;
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [menuOpen]);
+
   function openProduct(value: Product) {
     switchingDialog.current = panel !== null;
     if (!panel) previousFocus.current = document.activeElement as HTMLElement;
@@ -124,7 +149,10 @@ export function Storefront({
   return (
     <div className={catalog ? "shop shop--architectural" : "shop shop--architectural shop--home"} id="top">
       <a className="shop-skip" href="#storefront-main">{t("Перейти к содержимому")}</a>
-      <header className="shop-header" ref={headerRef}>
+      <header
+        className={`shop-header${mobileHeaderHidden ? " shop-header--mobile-hidden" : ""}`}
+        ref={headerRef}
+      >
         <div className="berk-mobile-header" aria-label={t("Мобильная навигация")}>
           <button
             type="button"
