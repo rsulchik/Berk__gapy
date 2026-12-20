@@ -112,7 +112,12 @@ export function ShopProvider({
           setCatalogStatus("ready");
         }
       } catch {
-        if (!controller.signal.aborted) setCatalogStatus("error");
+        // Keep the bundled workbook catalog usable when the optional live
+        // Supabase overrides are unavailable.
+        if (!controller.signal.aborted) {
+          setChanges([]);
+          setCatalogStatus("ready");
+        }
       }
     }
     void loadCatalog();

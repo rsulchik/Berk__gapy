@@ -8,12 +8,14 @@ export const loadInitialCatalog = createServerFn({ method: "GET" }).handler(
     const { gapyCatalogSupabase } = (context ?? {}) as {
       gapyCatalogSupabase?: PublicSupabaseConfig | null;
     };
-    if (gapyCatalogSupabase === null) return [];
-    if (!gapyCatalogSupabase) return null;
+    // The local workbook is a valid catalog on its own. If Supabase is not
+    // configured or its optional change table is unavailable, render it and
+    // continue without live overrides instead of blanking the catalog.
+    if (gapyCatalogSupabase === null || !gapyCatalogSupabase) return [];
     try {
       return await readCatalogChanges(gapyCatalogSupabase);
     } catch {
-      return null;
+      return [];
     }
   },
 );
