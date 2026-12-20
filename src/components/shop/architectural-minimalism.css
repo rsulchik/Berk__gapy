@@ -4,16 +4,16 @@
  * existing storefront and cinematic CSS. The door scroll film remains intact.
  */
 .shop--architectural {
-  --shop-paper: #ffffff;
-  --shop-ink: #171717;
-  --shop-olive: #171717;
-  --shop-olive-dark: #111111;
-  --shop-muted: #72706c;
-  --shop-line: #e6e4e0;
-  --shop-brass: #56534f;
-  --am-surface: #f7f7f5;
-  --am-deep: #171717;
-  --am-stone: #e5e2dd;
+  --shop-paper: #f5f2eb;
+  --shop-ink: #2d3128;
+  --shop-olive: #58634b;
+  --shop-olive-dark: #2f382c;
+  --shop-muted: #746f63;
+  --shop-line: #dcd6ca;
+  --shop-brass: #b18a5a;
+  --am-surface: #ece8de;
+  --am-deep: #2d3128;
+  --am-stone: #d7cebd;
   font-family: Manrope, ui-sans-serif, system-ui, sans-serif;
   background: #fff;
   color: var(--am-deep);
@@ -1047,4 +1047,172 @@
 
 @media (prefers-reduced-motion: reduce) {
   .shop--architectural .berk-scroll-story { height: 90svh; }
+}
+
+/* BERK GAPY palette: warm stone, olive and brass. Interaction patterns stay
+   mobile-first, while the visual language remains distinctly our own. */
+.shop--architectural {
+  background: var(--shop-paper);
+  color: var(--am-deep);
+}
+.shop--architectural .shop-header,
+.shop--home.shop--architectural .shop-header,
+.shop--home.shop--catalog-visible .shop-header {
+  background: rgba(245, 242, 235, .96);
+  color: var(--shop-ink);
+  border-bottom-color: var(--shop-line);
+}
+.shop--architectural .shop-brand .berk-wordmark { color: var(--shop-olive-dark); }
+.shop--architectural .shop-brand .berk-wordmark small { color: var(--shop-muted); }
+.shop--architectural .shop-nav > a { color: var(--shop-olive-dark); }
+.shop--architectural .shop-nav > a:hover,
+.shop--architectural .shop-nav > a:focus-visible {
+  color: var(--shop-brass);
+  border-color: var(--shop-brass);
+}
+.shop--architectural .shop-icon:hover,
+.shop--architectural .shop-icon:focus-visible {
+  background: #e8e1d4;
+  color: var(--shop-olive-dark);
+}
+.shop--architectural .shop-header-cart,
+.shop--home:not(.shop--catalog-visible) .shop-header-cart {
+  background: #ebe4d7;
+  border-color: #cfc3b0;
+  color: var(--shop-olive-dark);
+}
+.shop--architectural .shop-count { background: var(--shop-olive-dark); }
+.shop--architectural .shop-header-actions .shop-language {
+  background: #fbf9f4;
+  border-color: #cfc3b0;
+}
+.shop--architectural .shop-header-actions .shop-language select {
+  background: #fbf9f4;
+  color: var(--shop-olive-dark);
+}
+.shop--architectural .shop-header-actions .shop-language:hover,
+.shop--architectural .shop-header-actions .shop-language:focus-within {
+  background: #e8e1d4;
+  border-color: var(--shop-brass);
+}
+.shop--architectural .berk-header-cta {
+  background: var(--shop-olive-dark);
+  color: #fffaf0;
+  border-color: var(--shop-olive-dark);
+}
+.shop--architectural .berk-header-cta:hover {
+  background: var(--shop-brass);
+  color: #fffaf0;
+  border-color: var(--shop-brass);
+}
+
+.shop--architectural .berk-scroll-story,
+.shop--architectural .berk-scroll-stage { background: #30382d; }
+.shop--architectural .berk-scene-eyebrow,
+.shop--architectural .berk-section-kicker { color: var(--shop-brass); }
+.shop--architectural .berk-scene-shade {
+  background:
+    radial-gradient(ellipse at 50% 42%, transparent 0%, rgba(23, 30, 23, .22) 100%),
+    linear-gradient(90deg, rgba(25, 34, 25, .82) 0%, rgba(25, 34, 25, .46) 40%, rgba(25, 34, 25, .04) 79%),
+    linear-gradient(0deg, rgba(25, 34, 25, .32), transparent 43%);
+}
+
+.shop--architectural .berk-collections,
+.shop--architectural .berk-finder,
+.shop--architectural .berk-story,
+.shop--architectural .berk-installed,
+.shop--architectural .berk-reviews { background: var(--shop-paper); }
+.shop--architectural .berk-featured,
+.shop--architectural .berk-services,
+.shop--architectural .berk-showroom { background: var(--am-surface); }
+.shop--architectural :is(.berk-feature-card, .berk-category-card, .shop-card,
+  .berk-installed-card, .berk-review-card) {
+  background: #fbf9f4;
+  border-color: var(--shop-line);
+}
+.shop--architectural :is(.berk-feature-media, .berk-category-media,
+  .berk-product-photo, .berk-related-card img) { background: #e6dfd2; }
+.shop--architectural .berk-action-primary,
+.shop--architectural .berk-finder-submit,
+.shop--architectural .berk-product-request,
+.shop--architectural .berk-product-actions .shop-button {
+  background: var(--shop-olive);
+  color: #fffaf0;
+  border-color: var(--shop-olive);
+}
+.shop--architectural :is(.berk-action-primary, .berk-finder-submit,
+  .berk-product-request, .berk-product-actions .shop-button):hover {
+  background: var(--shop-olive-dark);
+  border-color: var(--shop-olive-dark);
+}
+.shop--architectural .berk-action-outline {
+  color: var(--shop-olive-dark);
+  border-color: var(--shop-olive);
+}
+.shop--architectural :is(.berk-inline-link, .berk-position-more) { color: var(--shop-olive-dark); }
+.shop--architectural .berk-featured-arrows button:hover {
+  background: #e8e1d4;
+  border-color: var(--shop-brass);
+}
+.shop--architectural .berk-finder-form,
+.shop--architectural .berk-services-faq,
+.shop--architectural .berk-product-specs { border-color: var(--shop-line); }
+.shop--architectural .berk-finder-form { background: #fbf9f4; }
+.shop--architectural .berk-variant--active {
+  background: #e8e1d4;
+  border-color: var(--shop-olive);
+}
+.shop--architectural .berk-product-price,
+.shop--architectural .berk-product-related { border-color: var(--shop-line); }
+
+.shop--architectural .shop-footer,
+.shop--home.shop--architectural .shop-footer {
+  background: var(--shop-olive-dark);
+  color: #f5f2eb;
+}
+.shop--architectural .shop-footer .shop-brand .berk-wordmark { color: #f5f2eb; }
+.shop--architectural .shop-footer .shop-brand small { color: #c9b48f; }
+.shop--architectural .berk-footer-lead > p { color: #d0c9ba; }
+.shop--architectural .berk-footer-links > a,
+.shop--architectural .berk-footer-contact > a,
+.shop--architectural .berk-footer-contact > span { color: #d9d1c2; }
+.shop--architectural .shop-footer .berk-footer-bottom { border-color: rgba(245, 242, 235, .18); }
+
+@media (max-width: 760px) {
+  .shop--architectural .shop-header,
+  .shop--home.shop--architectural .shop-header,
+  .shop--home.shop--catalog-visible .shop-header { background: var(--shop-paper); }
+  .shop--architectural .berk-mobile-header-button { color: var(--shop-olive-dark); }
+  .shop--architectural .berk-mobile-header-button:active { background: #e8e1d4; }
+  .shop--architectural .berk-mobile-brand { color: var(--shop-olive-dark); }
+  .shop--architectural .berk-mobile-count {
+    background: var(--shop-brass);
+    color: #fffaf0;
+  }
+  .shop--architectural .berk-mobile-search a {
+    color: var(--shop-olive-dark);
+    background: #ebe4d7;
+    border: 1px solid #ded4c4;
+  }
+  .shop--architectural .berk-mobile-search span { color: var(--shop-muted); }
+  .shop--architectural .berk-mobile-menu {
+    border-color: var(--shop-line);
+    background: rgba(245, 242, 235, .98);
+    box-shadow: 0 18px 30px rgba(47, 56, 44, .16);
+  }
+  .shop--architectural .berk-mobile-menu a {
+    color: var(--shop-olive-dark);
+    border-color: #e6dfd3;
+  }
+  .shop--architectural .berk-mobile-bottom-nav {
+    border-color: #d8cfbf;
+    background: rgba(245, 242, 235, .96);
+    box-shadow: 0 8px 30px rgba(47, 56, 44, .18);
+  }
+  .shop--architectural .berk-mobile-bottom-nav :is(a, button) { color: var(--shop-olive-dark); }
+  .shop--architectural .berk-mobile-bottom-nav a.is-active { color: #fffaf0; }
+  .shop--architectural .berk-mobile-bottom-nav a.is-active::before {
+    border-color: var(--shop-paper);
+    background: var(--shop-olive-dark);
+  }
 }
