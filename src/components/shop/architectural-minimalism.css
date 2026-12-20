@@ -4,14 +4,14 @@
  * existing storefront and cinematic CSS. The door scroll film remains intact.
  */
 .shop--architectural {
-  --shop-paper: #f5f2eb;
+  --shop-paper: #ffffff;
   --shop-ink: #2d3128;
   --shop-olive: #58634b;
   --shop-olive-dark: #2f382c;
   --shop-muted: #746f63;
   --shop-line: #dcd6ca;
   --shop-brass: #b18a5a;
-  --am-surface: #ece8de;
+  --am-surface: #ffffff;
   --am-deep: #2d3128;
   --am-stone: #d7cebd;
   font-family: Manrope, ui-sans-serif, system-ui, sans-serif;
@@ -1049,7 +1049,7 @@
   .shop--architectural .berk-scroll-story { height: 90svh; }
 }
 
-/* BERK GAPY palette: warm stone, olive and brass. Interaction patterns stay
+/* BERK GAPY palette: white, olive and brass. Interaction patterns stay
    mobile-first, while the visual language remains distinctly our own. */
 .shop--architectural {
   background: var(--shop-paper);
@@ -1058,7 +1058,7 @@
 .shop--architectural .shop-header,
 .shop--home.shop--architectural .shop-header,
 .shop--home.shop--catalog-visible .shop-header {
-  background: rgba(245, 242, 235, .96);
+  background: rgba(255, 255, 255, .96);
   color: var(--shop-ink);
   border-bottom-color: var(--shop-line);
 }
@@ -1083,11 +1083,11 @@
 }
 .shop--architectural .shop-count { background: var(--shop-olive-dark); }
 .shop--architectural .shop-header-actions .shop-language {
-  background: #fbf9f4;
+  background: #ffffff;
   border-color: #cfc3b0;
 }
 .shop--architectural .shop-header-actions .shop-language select {
-  background: #fbf9f4;
+  background: #ffffff;
   color: var(--shop-olive-dark);
 }
 .shop--architectural .shop-header-actions .shop-language:hover,
@@ -1127,7 +1127,7 @@
 .shop--architectural .berk-showroom { background: var(--am-surface); }
 .shop--architectural :is(.berk-feature-card, .berk-category-card, .shop-card,
   .berk-installed-card, .berk-review-card) {
-  background: #fbf9f4;
+  background: #ffffff;
   border-color: var(--shop-line);
 }
 .shop--architectural :is(.berk-feature-media, .berk-category-media,
@@ -1157,7 +1157,7 @@
 .shop--architectural .berk-finder-form,
 .shop--architectural .berk-services-faq,
 .shop--architectural .berk-product-specs { border-color: var(--shop-line); }
-.shop--architectural .berk-finder-form { background: #fbf9f4; }
+.shop--architectural .berk-finder-form { background: #ffffff; }
 .shop--architectural .berk-variant--active {
   background: #e8e1d4;
   border-color: var(--shop-olive);
@@ -1181,7 +1181,7 @@
 @media (max-width: 760px) {
   .shop--architectural .shop-header,
   .shop--home.shop--architectural .shop-header,
-  .shop--home.shop--catalog-visible .shop-header { background: var(--shop-paper); }
+  .shop--home.shop--catalog-visible .shop-header { background: #ffffff; }
   .shop--architectural .berk-mobile-header-button { color: var(--shop-olive-dark); }
   .shop--architectural .berk-mobile-header-button:active { background: #e8e1d4; }
   .shop--architectural .berk-mobile-brand { color: var(--shop-olive-dark); }
@@ -1197,7 +1197,7 @@
   .shop--architectural .berk-mobile-search span { color: var(--shop-muted); }
   .shop--architectural .berk-mobile-menu {
     border-color: var(--shop-line);
-    background: rgba(245, 242, 235, .98);
+    background: rgba(255, 255, 255, .98);
     box-shadow: 0 18px 30px rgba(47, 56, 44, .16);
   }
   .shop--architectural .berk-mobile-menu a {
@@ -1206,7 +1206,7 @@
   }
   .shop--architectural .berk-mobile-bottom-nav {
     border-color: #d8cfbf;
-    background: rgba(245, 242, 235, .96);
+    background: rgba(255, 255, 255, .96);
     box-shadow: 0 8px 30px rgba(47, 56, 44, .18);
   }
   .shop--architectural .berk-mobile-bottom-nav :is(a, button) { color: var(--shop-olive-dark); }
