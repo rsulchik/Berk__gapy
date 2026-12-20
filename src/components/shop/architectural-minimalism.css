@@ -1244,3 +1244,63 @@
     display: none;
   }
 }
+
+/* Touch devices have no real hover. Keep the press state native instead of
+   leaving card lifts, image zooms or CTA overlays stuck after a tap. */
+@media (hover: none), (pointer: coarse) {
+  .shop--architectural .shop-nav > a:hover {
+    color: var(--shop-olive-dark);
+    border-color: transparent;
+  }
+  .shop--architectural .shop-icon:hover {
+    background: transparent;
+    color: inherit;
+    transform: none;
+  }
+  .shop--architectural .shop-header-cart:hover {
+    background: #ebe4d7;
+    color: var(--shop-olive-dark);
+  }
+  .shop--architectural .shop-header-actions .shop-language:hover {
+    background: #fff;
+    border-color: #cfc3b0;
+    transform: none;
+  }
+  .shop--architectural .berk-header-cta:hover {
+    background: var(--shop-olive-dark);
+    color: #fffaf0;
+    border-color: var(--shop-olive-dark);
+  }
+  .shop--architectural .berk-action:hover {
+    transform: none;
+  }
+  .shop--architectural .berk-action-outline:hover {
+    background: transparent;
+  }
+  .shop--architectural .berk-category-card:hover,
+  .shop--architectural .berk-feature-card:hover > a,
+  .shop--architectural .berk-installed-card:hover,
+  .shop--architectural .berk-review-card:hover,
+  .shop--architectural .shop-card:hover {
+    transform: none;
+  }
+  .shop--architectural .berk-category-card:hover .berk-category-media::after {
+    opacity: 0;
+  }
+  .shop--architectural .berk-category-card:hover .berk-category-media img,
+  .shop--architectural .berk-feature-card:hover .berk-feature-media img,
+  .shop--architectural .berk-installed-card:hover img,
+  .shop--architectural .shop-card:hover .berk-position-image-link img,
+  .shop--architectural .shop-card:hover .shop-card-image img {
+    transform: none;
+    filter: none;
+  }
+  .shop--architectural .shop-card:hover .berk-card-image-cta {
+    opacity: 0;
+    transform: translate(-50%, 8px);
+  }
+  .shop--architectural .shop-card:focus-within .berk-card-image-cta {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
