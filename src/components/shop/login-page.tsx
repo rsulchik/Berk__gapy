@@ -1,4 +1,11 @@
-import { DoorClosed } from "lucide-react";
+import {
+  DoorClosed,
+  Grid2X2,
+  Home,
+  ShoppingBag,
+  Sparkles,
+  UserRound,
+} from "lucide-react";
 import { useEffect, useState, type FormEvent } from "react";
 
 import door from "@/assets/hero.jpg";
@@ -248,6 +255,28 @@ export function LoginPage({
         </section>
         <img src={door} alt="" className="shop-auth-image" />
       </main>
+      <nav className="berk-mobile-bottom-nav" aria-label={t("Мобильная навигация")}>
+        <a href="/#cart" aria-label={t("Корзина")}>
+          <ShoppingBag size={25} strokeWidth={1.7} aria-hidden="true" />
+          <span>{t("Корзина")}</span>
+        </a>
+        <a className="is-active" href="/login" aria-current="page" aria-label={t("Профиль")}>
+          <UserRound size={25} strokeWidth={1.7} aria-hidden="true" />
+          <span>{t("Профиль")}</span>
+        </a>
+        <a href="/" aria-label={t("Главная")}>
+          <Home size={29} strokeWidth={1.75} aria-hidden="true" />
+          <span>{t("Главная")}</span>
+        </a>
+        <a href="/doors" aria-label={t("Каталог")}>
+          <Grid2X2 size={25} strokeWidth={1.7} aria-hidden="true" />
+          <span>{t("Каталог")}</span>
+        </a>
+        <a href="/#berk-finder" aria-label={t("Подбор")}>
+          <Sparkles size={26} strokeWidth={1.7} aria-hidden="true" />
+          <span>{t("Подбор")}</span>
+        </a>
+      </nav>
     </div>
   );
 }

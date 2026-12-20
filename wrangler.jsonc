@@ -5,6 +5,10 @@
   "compatibility_date": "2026-12-20",
   "compatibility_flags": ["nodejs_compat"],
   "no_bundle": true,
+  "vars": {
+    "SUPABASE_URL": "https://dalmtmqjnxbuzzccbfao.supabase.co",
+    "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_GtMl8wSWcmvvK6QipUh36Q_Wqd6cETy"
+  },
   "rules": [
     {
       "type": "ESModule",

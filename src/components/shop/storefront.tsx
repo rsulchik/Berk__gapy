@@ -126,6 +126,16 @@ export function Storefront({
     return () => window.removeEventListener("scroll", onScroll);
   }, [menuOpen]);
 
+  useEffect(() => {
+    if (window.location.hash !== "#cart") return;
+    setPanel("cart");
+    window.history.replaceState(
+      null,
+      "",
+      `${window.location.pathname}${window.location.search}`,
+    );
+  }, []);
+
   function openProduct(value: Product) {
     switchingDialog.current = panel !== null;
     if (!panel) previousFocus.current = document.activeElement as HTMLElement;
