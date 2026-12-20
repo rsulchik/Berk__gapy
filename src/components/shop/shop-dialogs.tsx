@@ -180,6 +180,7 @@ function CartContents() {
   if (!cart.length)
     return <p className="shop-panel-empty">{t("Корзина пока пуста.")}</p>;
   const cartTotal = demo.reduce((sum, line) => sum + lineTotal(line), 0);
+  const itemCount = cart.reduce((sum, line) => sum + line.qty, 0);
   if (checkout === "demo" && demo.length)
     return (
       <OrderForm
@@ -202,6 +203,13 @@ function CartContents() {
     );
   return (
     <>
+      <div className="shop-cart-intro">
+        <div>
+          <p className="shop-kicker">{t("BERK GAPY / ЗАКАЗ")}</p>
+          <strong>{t("Ваш заказ")}</strong>
+        </div>
+        <span>{itemCount} {t("шт.")}</span>
+      </div>
       {catalog.length > 0 && (
         <CartSection
           cart={catalog}
@@ -284,8 +292,11 @@ function CartSection({
   }
 
   return (
-    <>
-      <h3>{t(real ? "Основной каталог" : "Демотовары")}</h3>
+    <section className="shop-cart-section">
+      <div className="shop-cart-section-head">
+        <h3>{t(real ? "Основной каталог" : "Демотовары")}</h3>
+        <span>{cart.reduce((sum, line) => sum + line.qty, 0)} {t("шт.")}</span>
+      </div>
       <ul className="shop-panel-list">
         {rows.map(({ line, name, image, variant }) => {
           return (
@@ -348,12 +359,10 @@ function CartSection({
           <dt>{t("Доставка")}</dt>
           <dd>{deliveryLabel}</dd>
         </div>
-        {!real && (
-          <div>
-            <dt>{t("Итого")}</dt>
-            <dd>{price(cartTotal + delivery)}</dd>
-          </div>
-        )}
+        <div>
+          <dt>{t("Итого")}</dt>
+          <dd>{price(cartTotal + delivery)}</dd>
+        </div>
       </dl>
       <div className="shop-order-actions">
         <button type="button" className="shop-button" onClick={onOrder}>
@@ -367,7 +376,7 @@ function CartSection({
           {t("Скачать расчёт")}
         </button>
       </div>
-    </>
+    </section>
   );
 }
 

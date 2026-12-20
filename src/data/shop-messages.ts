@@ -104,6 +104,8 @@ export const shopMessages: Readonly<
   "В избранное": ["Halananlara goş", "Add to favorites"],
   "Добавить к сравнению": ["Deňeşdirmäge goş", "Add to comparison"],
   "Корзина пока пуста.": ["Sebet entek boş.", "Your cart is empty."],
+  "BERK GAPY / ЗАКАЗ": ["BERK GAPY / SARGYT", "BERK GAPY / ORDER"],
+  "Ваш заказ": ["Siziň sargydyňyz", "Your order"],
   "шт.": ["sany", "pcs"],
   "расчёт корзины": ["sebediň bahasynyň hasaby", "cart estimate"],
   "Количество: {name}": ["Mukdary: {name}", "Quantity: {name}"],
