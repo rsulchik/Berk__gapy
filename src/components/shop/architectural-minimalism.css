@@ -1304,3 +1304,196 @@
     transform: translate(-50%, 0);
   }
 }
+
+/* Apple-inspired home screen: quiet chrome, system type and tactile controls. */
+.shop--home.shop--architectural {
+  --apple-paper: #f5f5f7;
+  --apple-ink: #1d1d1f;
+  --apple-blue: #0071e3;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+  background: var(--apple-paper);
+  color: var(--apple-ink);
+}
+
+.shop--home.shop--architectural .shop-header {
+  background: rgba(255, 255, 255, .78);
+  color: var(--apple-ink);
+  border-bottom-color: rgba(0, 0, 0, .08);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  backdrop-filter: blur(22px) saturate(180%);
+}
+
+.shop--home.shop--architectural .shop-brand .berk-wordmark,
+.shop--home.shop--architectural .shop-brand .berk-wordmark small,
+.shop--home.shop--architectural .shop-nav > a,
+.shop--home.shop--architectural .shop-mobile-brand {
+  font-family: inherit;
+}
+
+.shop--home.shop--architectural .shop-brand .berk-wordmark {
+  color: var(--apple-ink);
+  font-weight: 700;
+  letter-spacing: -.045em;
+}
+
+.shop--home.shop--architectural .shop-nav > a {
+  color: rgba(29, 29, 31, .78);
+  border-bottom-color: transparent;
+}
+
+.shop--home.shop--architectural .shop-header-actions .shop-language,
+.shop--home.shop--architectural .berk-header-cta {
+  border-radius: 999px;
+}
+
+.shop--home.shop--architectural .berk-header-cta {
+  background: var(--apple-ink);
+  border-color: var(--apple-ink);
+  color: #fff;
+}
+
+.shop--home.shop--architectural .berk-scroll-stage {
+  background: #000;
+  border-radius: 0 0 30px 30px;
+}
+
+.shop--home.shop--architectural .berk-scene-shade {
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, .08) 0%, rgba(0, 0, 0, .04) 35%, rgba(0, 0, 0, .68) 100%),
+    linear-gradient(90deg, rgba(0, 0, 0, .34) 0%, transparent 62%);
+}
+
+.shop--home.shop--architectural .berk-scene-copy {
+  font-family: inherit;
+}
+
+.shop--home.shop--architectural .berk-scene-eyebrow {
+  color: rgba(255, 255, 255, .72);
+  font-size: 10px;
+  letter-spacing: .14em;
+}
+
+.shop--home.shop--architectural .berk-scene-copy h1 {
+  font-family: inherit;
+  font-weight: 650;
+  letter-spacing: -.055em;
+  text-shadow: none;
+}
+
+.shop--home.shop--architectural .berk-scene-copy p {
+  color: rgba(255, 255, 255, .86);
+  text-shadow: none;
+}
+
+.shop--home.shop--architectural .berk-action {
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 650;
+  transition: transform .16s cubic-bezier(.2, .8, .2, 1), background-color .16s ease, border-color .16s ease;
+}
+
+.shop--home.shop--architectural .berk-action-primary {
+  background: #fff;
+  border: 1px solid rgba(255, 255, 255, .92);
+  color: var(--apple-ink);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .18);
+}
+
+.shop--home.shop--architectural .berk-action-outline {
+  background: rgba(255, 255, 255, .16);
+  border: 1px solid rgba(255, 255, 255, .55);
+  color: #fff;
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
+}
+
+.shop--home.shop--architectural .berk-action:active,
+.shop--home.shop--architectural .berk-mobile-header-button:active,
+.shop--home.shop--architectural .shop-icon:active {
+  transform: scale(.96);
+}
+
+.shop--home.shop--architectural .berk-mobile-brand {
+  color: var(--apple-ink);
+  font-family: inherit;
+  font-weight: 700;
+  letter-spacing: -.045em;
+}
+
+.shop--home.shop--architectural .berk-mobile-search a {
+  background: rgba(245, 245, 247, .94);
+  border: 1px solid rgba(0, 0, 0, .06);
+  border-radius: 18px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), 0 4px 14px rgba(0, 0, 0, .04);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  backdrop-filter: blur(16px) saturate(140%);
+}
+
+.shop--home.shop--architectural .berk-mobile-search span {
+  color: rgba(29, 29, 31, .58);
+}
+
+.shop--home.shop--architectural .berk-collections {
+  background: var(--apple-paper);
+  color: var(--apple-ink);
+}
+
+.shop--home.shop--architectural .berk-category-card {
+  overflow: hidden;
+  border: 0;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, .06);
+}
+
+.shop--home.shop--architectural .berk-category-card > span:last-child {
+  padding: 18px 20px 20px;
+  font-family: inherit;
+  font-weight: 600;
+  letter-spacing: -.025em;
+}
+
+.shop--home.shop--architectural .berk-category-media {
+  background: #f5f5f7;
+}
+
+@media (max-width: 760px) {
+  .shop--home.shop--architectural .shop-header {
+    background: rgba(255, 255, 255, .88);
+  }
+  .shop--home.shop--architectural .berk-scroll-stage {
+    border-radius: 0 0 24px 24px;
+  }
+  .shop--home.shop--architectural .berk-scene-copy h1 {
+    font-size: clamp(38px, 10vw, 54px);
+    line-height: 1.04;
+    letter-spacing: -.06em;
+  }
+  .shop--home.shop--architectural .berk-action {
+    min-height: 46px;
+    padding-inline: 16px;
+    font-size: 12px;
+  }
+  :is(.shop--home.shop--architectural) .berk-mobile-bottom-nav {
+    border-color: rgba(255, 255, 255, .72);
+    background: rgba(255, 255, 255, .72);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, .14);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    backdrop-filter: blur(24px) saturate(180%);
+  }
+  :is(.shop--home.shop--architectural) .berk-mobile-bottom-nav a.is-active::before {
+    background: var(--apple-ink);
+    border-color: rgba(255, 255, 255, .96);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .shop--home.shop--architectural .shop-header,
+  .shop--home.shop--architectural .berk-action-outline,
+  .shop--home.shop--architectural .berk-mobile-search a,
+  :is(.shop--home.shop--architectural) .berk-mobile-bottom-nav {
+    background: #fff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
