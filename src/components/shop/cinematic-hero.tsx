@@ -102,8 +102,13 @@ export function CinematicHero() {
       const room = Math.max(1, story.offsetHeight - stage.offsetHeight);
       const progress = clamp(-bounds.top / room);
       const reduced = reduceMotion.matches;
-      const fade = reduced ? 1 : clamp(1 - progress / 0.27);
-      const videoProgress = clamp(progress / 0.80);
+      // Keep the intro stable while the scene moves. It only fades during
+      // the final hand-off, so a normal wheel gesture never leaves a blank
+      // frame with half of the heading clipped away.
+      const fade = reduced
+        ? 1
+        : clamp(1 - Math.max(0, progress - 0.72) / 0.28);
+      const videoProgress = clamp(progress / 0.96);
 
       story.style.setProperty("--berk-intro-opacity", String(fade));
       // Avoid re-compositing a full-viewport video layer on touch phones.

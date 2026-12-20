@@ -858,3 +858,19 @@
     background: #ffffff;
   }
 }
+
+/* Keep the cinematic entrance focused: the previous 240svh made the copy
+   disappear while the same image remained on screen for too long. */
+.shop--architectural .berk-scroll-story { height: 145svh; }
+
+@media (max-width: 760px) {
+  .shop--architectural .berk-scroll-story { height: 135svh; }
+}
+
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 540px) {
+  .shop--architectural .berk-scroll-story { height: 135svh; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shop--architectural .berk-scroll-story { height: 90svh; }
+}
