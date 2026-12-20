@@ -193,6 +193,7 @@ function CartContents() {
     return (
       <PositionRequestForm
         items={catalog.map((line) => ({ positionId: line.id, qty: line.qty }))}
+        mock
         onBack={() => setCheckout(null)}
         onSent={(id) => {
           catalog.forEach((line) => removeLine(line.key));

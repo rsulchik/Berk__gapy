@@ -5,6 +5,7 @@ import {
   doorRequestSchema,
   type PositionLine,
 } from "@/lib/door-request";
+import { orderFields } from "@/lib/order-request";
 import { useShopLocale } from "@/lib/shop-locale";
 
 import { positionSize, positionPriceTmt } from "@/lib/live-catalog";
@@ -19,9 +20,11 @@ export function PositionRequestForm({
   items,
   onSent,
   onBack,
+  mock = false,
 }: Selection & {
   onSent?: (id: string) => void;
   onBack?: () => void;
+  mock?: boolean;
 }) {
   const { locale, t, price } = useShopLocale();
   const { positionById } = useShop();
@@ -29,7 +32,14 @@ export function PositionRequestForm({
     "idle" | "sending" | "invalid" | "missing" | "error" | "sent"
   >("idle");
   const [available, setAvailable] = useState<boolean>();
+  const [fulfillment, setFulfillment] = useState<"delivery" | "pickup">(
+    "delivery",
+  );
   useEffect(() => {
+    if (mock) {
+      setAvailable(true);
+      return;
+    }
     const controller = new AbortController();
     async function check() {
       try {
@@ -48,13 +58,32 @@ export function PositionRequestForm({
     }
     void check();
     return () => controller.abort();
-  }, []);
+  }, [mock]);
   const submitting = useRef(false);
   const draft = useRef<{ id: string; signature: string }>(null);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (submitting.current || !available) return;
+    if (mock) {
+      const form = new FormData(event.currentTarget);
+      const parsed = orderFields.safeParse({
+        name: form.get("name"),
+        phone: form.get("phone"),
+        fulfillment,
+        address: form.get("address") ?? "",
+        measure: form.has("measure"),
+      });
+      if (!parsed.success) {
+        setStatus("invalid");
+        return;
+      }
+      const id = crypto.randomUUID();
+      draft.current = { id, signature: JSON.stringify(parsed.data) };
+      setStatus("sent");
+      onSent?.(id);
+      return;
+    }
     const phone = String(
       new FormData(event.currentTarget).get("phone") ?? "",
     ).trim();
@@ -141,7 +170,7 @@ export function PositionRequestForm({
           </ul>
         </div>
       )}
-      {available === false && (
+      {!mock && available === false && (
         <div role="status">
           {t("Приём онлайн-заявок временно недоступен. Позвоните в магазин.")}{" "}
           <a
@@ -152,7 +181,71 @@ export function PositionRequestForm({
           </a>
         </div>
       )}
-      {available !== false && (
+      {mock ? (
+        <fieldset
+          disabled={status === "sending"}
+          className="position-request-fields shop-mock-order-fields"
+        >
+          <legend>{t("Оформление mock-заказа")}</legend>
+          <label>
+            {t("Имя")}
+            <input
+              name="name"
+              autoComplete="name"
+              required
+              minLength={2}
+              maxLength={100}
+              placeholder={t("Ваше имя")}
+            />
+          </label>
+          <label>
+            {t("Телефон")}
+            <input
+              name="phone"
+              type="tel"
+              autoComplete="tel"
+              placeholder="+993…"
+              required
+              maxLength={30}
+            />
+          </label>
+          <label>
+            {t("Получение")}
+            <select
+              name="fulfillment"
+              value={fulfillment}
+              onChange={(event) => {
+                setFulfillment(
+                  event.target.value === "pickup" ? "pickup" : "delivery",
+                );
+              }}
+            >
+              <option value="delivery">{t("Доставка")}</option>
+              <option value="pickup">{t("Самовывоз")}</option>
+            </select>
+          </label>
+          {fulfillment === "delivery" && (
+            <label>
+              {t("Адрес доставки")}
+              <input
+                name="address"
+                autoComplete="street-address"
+                required
+                minLength={4}
+                maxLength={240}
+                placeholder={t("Город, улица, дом")}
+              />
+            </label>
+          )}
+          <label className="shop-order-check">
+            <input name="measure" type="checkbox" />
+            {t("Нужен замер")}
+          </label>
+          <button className="shop-button" type="submit">
+            {t("Подтвердить заказ")}
+          </button>
+        </fieldset>
+      ) : available !== false ? (
         <fieldset
           disabled={status === "sending" || !available}
           className="position-request-fields"
@@ -172,12 +265,16 @@ export function PositionRequestForm({
             {t(status === "sending" ? "Отправляем…" : "Отправить заявку")}
           </button>
         </fieldset>
-      )}
-      {available !== false && (
+      ) : null}
+      {mock ? (
+        <p className="shop-order-note shop-mock-order-note">
+          {t("Демонстрационный режим: заявка не отправляется в магазин.")}
+        </p>
+      ) : available !== false ? (
         <p className="shop-order-note">
           {t("Контактные данные будут переданы магазину для обработки заявки.")}
         </p>
-      )}
+      ) : null}
       {onBack && (
         <button
           type="button"
