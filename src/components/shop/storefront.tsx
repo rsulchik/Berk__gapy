@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { Heart, Menu, Search, Scale, ShoppingBag, UserRound, X, ArrowUpRight } from "lucide-react";
+import { Grid2X2, Heart, Home, Menu, Search, Scale, ShoppingBag, Sparkles, UserRound, X, ArrowUpRight } from "lucide-react";
 import { Toaster } from "sonner";
 
 import { useShopLocale } from "@/lib/shop-locale";
@@ -21,6 +21,8 @@ const words = {
     services: "Услуги", about: "Философия", contact: "Связаться",
     estimate: "Получить расчёт",
     menu: "Меню", close: "Закрыть меню",
+    home: "Главная", profile: "Профиль", selection: "Подбор",
+    searchPlaceholder: "Поиск по товарам и брендам",
     note: "Двери и фурнитура для вашего пространства.",
   },
   tk: {
@@ -28,6 +30,8 @@ const words = {
     services: "Hyzmatlar", about: "Biziň pikirimiz", contact: "Habarlaşmak",
     estimate: "Hasaplama almak",
     menu: "Menýu", close: "Menýuny ýap",
+    home: "Baş sahypa", profile: "Profil", selection: "Saýlaw",
+    searchPlaceholder: "Harytlary we markalary gözlemek",
     note: "Giňişligiňiz üçin gapylar we esbaplar.",
   },
   en: {
@@ -35,6 +39,8 @@ const words = {
     services: "Services", about: "Our approach", contact: "Contact",
     estimate: "Get an estimate",
     menu: "Menu", close: "Close menu",
+    home: "Home", profile: "Profile", selection: "Find",
+    searchPlaceholder: "Search products and brands",
     note: "Doors and hardware for your space.",
   },
 } as const;
@@ -119,6 +125,30 @@ export function Storefront({
     <div className={catalog ? "shop shop--architectural" : "shop shop--architectural shop--home"} id="top">
       <a className="shop-skip" href="#storefront-main">{t("Перейти к содержимому")}</a>
       <header className="shop-header" ref={headerRef}>
+        <div className="berk-mobile-header" aria-label={t("Мобильная навигация")}>
+          <button
+            type="button"
+            className="berk-mobile-header-button"
+            aria-label={menuOpen ? c.close : c.menu}
+            aria-expanded={menuOpen}
+            aria-controls="berk-mobile-navigation"
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            {menuOpen ? <X size={27} strokeWidth={1.8} aria-hidden="true" /> : <Menu size={27} strokeWidth={1.8} aria-hidden="true" />}
+          </button>
+          <a href="/" className="berk-mobile-brand" aria-label={t("На главную") + " — Berk Gapy"}>
+            BERK GAPY
+          </a>
+          <button
+            type="button"
+            className="berk-mobile-header-button"
+            aria-label={t("Избранное")}
+            onClick={() => openPanel("favorites")}
+          >
+            <Heart size={29} strokeWidth={1.55} aria-hidden="true" />
+            {favorites.length > 0 && <span className="berk-mobile-count">{favorites.length}</span>}
+          </button>
+        </div>
         <div className="shop-wrap shop-header-row">
           <Brand />
           <nav
@@ -184,6 +214,26 @@ export function Storefront({
             </button>
           </div>
         </div>
+        <nav
+          className={menuOpen ? "berk-mobile-menu berk-mobile-menu--open" : "berk-mobile-menu"}
+          id="berk-mobile-navigation"
+          aria-label={t("Основное меню")}
+        >
+          {navLinks.map((link) => (
+            <a key={link.href} href={link.href} onClick={() => setMenuOpen(false)}>
+              {link.label} <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
+          ))}
+          <a href="/login" onClick={() => setMenuOpen(false)}>
+            <UserRound size={18} aria-hidden="true" /> {c.profile}
+          </a>
+        </nav>
+        <div className="berk-mobile-search">
+          <a href="/doors#door-search" aria-label={t("Поиск по каталогу")}>
+            <Search size={25} strokeWidth={1.8} aria-hidden="true" />
+            <span>{c.searchPlaceholder}</span>
+          </a>
+        </div>
       </header>
       <main id="storefront-main" ref={mainRef} tabIndex={-1}>
         {catalog ? catalog(openProduct) : (
@@ -197,6 +247,28 @@ export function Storefront({
           </>
         )}
       </main>
+      <nav className="berk-mobile-bottom-nav" aria-label={t("Мобильная навигация")}>
+        <button type="button" onClick={() => openPanel("cart")} aria-label={t("Корзина")}>
+          <ShoppingBag size={25} strokeWidth={1.7} aria-hidden="true" />
+          <span>{t("Корзина")}</span>
+        </button>
+        <a href="/login" aria-label={c.profile}>
+          <UserRound size={25} strokeWidth={1.7} aria-hidden="true" />
+          <span>{c.profile}</span>
+        </a>
+        <a className={!catalog ? "is-active" : ""} href="/" aria-label={c.home}>
+          <Home size={29} strokeWidth={1.75} aria-hidden="true" />
+          <span>{c.home}</span>
+        </a>
+        <a className={catalog ? "is-active" : ""} href="/doors" aria-label={c.catalog}>
+          <Grid2X2 size={25} strokeWidth={1.7} aria-hidden="true" />
+          <span>{c.catalog}</span>
+        </a>
+        <a href={catalog ? "/#berk-finder" : "#berk-finder"} aria-label={c.selection}>
+          <Sparkles size={26} strokeWidth={1.7} aria-hidden="true" />
+          <span>{c.selection}</span>
+        </a>
+      </nav>
       <footer className="shop-footer" id="berk-footer">
         <div className="shop-wrap berk-footer-grid">
           <div className="berk-footer-lead">

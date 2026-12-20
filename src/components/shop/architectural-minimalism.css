@@ -115,6 +115,10 @@
 }
 .shop--architectural .berk-nav-toggle,
 .shop--architectural .berk-mobile-tools { display: none; }
+.berk-mobile-header,
+.berk-mobile-search,
+.berk-mobile-menu,
+.berk-mobile-bottom-nav { display: none; }
 
 /* One cinematic scene, not a succession of busy banners. */
 .shop--architectural .berk-scroll-story { background: #161616; }
@@ -702,6 +706,170 @@
   .shop--architectural .berk-story-visual { min-height: 490px; }
   .shop--architectural .shop-footer .berk-footer-grid { grid-template-columns: 1.5fr 1fr 1fr; }
   .shop--architectural .berk-footer-contact { grid-column: 2 / 4; }
+}
+
+/* Mobile storefront shell: compact top bar, search field and floating tab bar. */
+@media (max-width: 760px) {
+  .shop--architectural .shop-header {
+    background: #fff;
+    border-bottom: 1px solid #eceae7;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .shop--architectural .shop-header-row { display: none; }
+
+  .shop--architectural .berk-mobile-header {
+    display: grid;
+    grid-template-columns: 46px minmax(0, 1fr) 46px;
+    align-items: center;
+    min-height: 78px;
+    padding: 8px 18px 0;
+  }
+  .shop--architectural .berk-mobile-header-button {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border: 0;
+    border-radius: 50%;
+    color: #171717;
+    background: transparent;
+  }
+  .shop--architectural .berk-mobile-header-button:active { background: #f1f0ed; }
+  .shop--architectural .berk-mobile-brand {
+    justify-self: center;
+    color: #151515;
+    font: 600 clamp(23px, 7vw, 31px)/1 Georgia, "Times New Roman", serif;
+    letter-spacing: .075em;
+    white-space: nowrap;
+    text-decoration: none;
+  }
+  .shop--architectural .berk-mobile-count {
+    position: absolute;
+    top: 2px;
+    right: 1px;
+    min-width: 17px;
+    height: 17px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #171717;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+  }
+
+  .shop--architectural .berk-mobile-search {
+    display: block;
+    padding: 10px 18px 17px;
+  }
+  .shop--architectural .berk-mobile-search a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 56px;
+    padding: 0 20px;
+    border-radius: 30px;
+    color: #171717;
+    background: #f3f3f2;
+    text-decoration: none;
+  }
+  .shop--architectural .berk-mobile-search span {
+    overflow: hidden;
+    color: #777674;
+    font-size: 15px;
+    line-height: 1.2;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .shop--architectural .berk-mobile-menu {
+    position: absolute;
+    top: 78px;
+    left: 0;
+    right: 0;
+    z-index: 5;
+    display: none;
+    padding: 10px 22px 18px;
+    border-top: 1px solid #eceae7;
+    border-bottom: 1px solid #e5e2de;
+    background: rgba(255,255,255,.98);
+    box-shadow: 0 18px 30px rgba(25,22,19,.12);
+  }
+  .shop--architectural .berk-mobile-menu.berk-mobile-menu--open { display: grid; }
+  .shop--architectural .berk-mobile-menu a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 48px;
+    border-bottom: 1px solid #f0eeeb;
+    color: #171717;
+    font-size: 14px;
+    font-weight: 650;
+    text-decoration: none;
+  }
+  .shop--architectural .berk-mobile-menu a:last-child { justify-content: flex-start; gap: 10px; border-bottom: 0; }
+
+  .shop--architectural .berk-mobile-bottom-nav {
+    position: fixed;
+    right: 18px;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    left: 18px;
+    z-index: 90;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: end;
+    min-height: 76px;
+    padding: 7px 7px 5px;
+    border: 1px solid #e7e5e2;
+    border-radius: 40px;
+    background: rgba(255,255,255,.96);
+    box-shadow: 0 8px 30px rgba(28,24,20,.16);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+  }
+  .shop--architectural .berk-mobile-bottom-nav :is(a, button) {
+    display: flex;
+    min-width: 0;
+    min-height: 66px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    border: 0;
+    color: #3b3a38;
+    background: transparent;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.1;
+    text-decoration: none;
+  }
+  .shop--architectural .berk-mobile-bottom-nav :is(a, button) span { white-space: nowrap; }
+  .shop--architectural .berk-mobile-bottom-nav a.is-active {
+    position: relative;
+    margin-top: -22px;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 750;
+  }
+  .shop--architectural .berk-mobile-bottom-nav a.is-active::before {
+    content: "";
+    position: absolute;
+    top: 1px;
+    width: 62px;
+    height: 62px;
+    border: 5px solid #fff;
+    border-radius: 50%;
+    background: #171717;
+    box-shadow: 0 4px 15px rgba(28,24,20,.2);
+    z-index: -1;
+  }
+  .shop--architectural .berk-mobile-bottom-nav a.is-active svg { margin-top: -2px; }
+  .shop--architectural main { padding-bottom: 100px; }
+  .shop--architectural .shop-footer { padding-bottom: 122px; }
 }
 @media (max-width: 760px) {
   .shop--architectural .shop-wrap { width: calc(100% - 36px); }
