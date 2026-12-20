@@ -1217,3 +1217,29 @@
     background: var(--shop-olive-dark);
   }
 }
+
+/* Keep hero copy above the floating mobile navigation at every phone height. */
+@media (max-width: 760px) {
+  .shop--architectural {
+    --berk-mobile-nav-clearance: clamp(292px, 35svh, 320px);
+  }
+  .shop--architectural .berk-scene-copy {
+    bottom: calc(var(--berk-mobile-nav-clearance) + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+@media (max-width: 760px) and (max-height: 680px) {
+  .shop--architectural {
+    --berk-mobile-nav-clearance: 292px;
+  }
+}
+
+@media (max-width: 760px) and (max-height: 540px) {
+  .shop--architectural {
+    --berk-mobile-nav-clearance: 260px;
+  }
+  .shop--architectural .berk-scene-eyebrow,
+  .shop--architectural .berk-scene-copy p {
+    display: none;
+  }
+}
