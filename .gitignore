@@ -1,0 +1,13 @@
+node_modules/
+.output/
+.wrangler/
+.tanstack/
+dist/
+coverage/
+tmp/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

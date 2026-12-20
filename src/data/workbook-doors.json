@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "door-11",
+    "model": "011-Зелёный кристалл",
+    "detail": "Техно-дерево №3",
+    "kind": "wood",
+    "asset": "techno-wood",
+    "variants": [
+      {
+        "row": 11,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×100",
+        "priceTmt": 80
+      },
+      {
+        "row": 13,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×120",
+        "priceTmt": 80
+      }
+    ],
+    "realImage": "door-01"
+  },
+  {
+    "id": "door-15",
+    "model": "056-Зелёный кристалл",
+    "detail": "Слоновая кость",
+    "kind": "wood",
+    "asset": "ivory",
+    "variants": [
+      {
+        "row": 15,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×100",
+        "priceTmt": 80
+      },
+      {
+        "row": 17,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×120",
+        "priceTmt": 80
+      }
+    ],
+    "realImage": "door-02"
+  },
+  {
+    "id": "door-19",
+    "model": "056-Зелёный кристалл",
+    "detail": "Серо-бежевый",
+    "kind": "wood",
+    "asset": "greige",
+    "variants": [
+      {
+        "row": 19,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×100",
+        "priceTmt": 80
+      },
+      {
+        "row": 21,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×120",
+        "priceTmt": 80
+      }
+    ],
+    "realImage": "door-03"
+  },
+  {
+    "id": "door-23",
+    "model": "D3066",
+    "detail": "Орех Рейган №3",
+    "kind": "wood",
+    "asset": "reagan-walnut",
+    "variants": [
+      {
+        "row": 23,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×100",
+        "priceTmt": 80
+      },
+      {
+        "row": 25,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×120",
+        "priceTmt": 80
+      }
+    ],
+    "realImage": "door-04"
+  },
+  {
+    "id": "door-27",
+    "model": "D3071",
+    "detail": "Серо-бежевый",
+    "kind": "wood",
+    "asset": "greige",
+    "variants": [
+      {
+        "row": 27,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×100",
+        "priceTmt": 80
+      },
+      {
+        "row": 29,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×120",
+        "priceTmt": 80
+      }
+    ],
+    "realImage": "door-05"
+  },
+  {
+    "id": "door-31",
+    "model": "Q007-Зелёный кристалл",
+    "detail": "Техно-дерево №3",
+    "kind": "wood",
+    "asset": "techno-wood",
+    "variants": [
+      {
+        "row": 31,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×120",
+        "priceTmt": 80
+      },
+      {
+        "row": 33,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×100",
+        "priceTmt": 80
+      }
+    ],
+    "realImage": "door-06"
+  },
+  {
+    "id": "door-35",
+    "model": "Зел. Кристалл",
+    "detail": "Светло-серый",
+    "kind": "wood",
+    "asset": "light-gray",
+    "variants": [
+      {
+        "row": 35,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×100",
+        "priceTmt": 80
+      },
+      {
+        "row": 37,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×120",
+        "priceTmt": 80
+      }
+    ],
+    "realImage": "door-07"
+  },
+  {
+    "id": "door-39",
+    "model": "Три квадрата",
+    "detail": "Слоновая кость",
+    "kind": "wood",
+    "asset": "three-squares",
+    "variants": [
+      {
+        "row": 39,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×100",
+        "priceTmt": 80
+      },
+      {
+        "row": 41,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×120",
+        "priceTmt": 80
+      }
+    ],
+    "realImage": "door-08"
+  },
+  {
+    "id": "door-43",
+    "model": "Вставное стекло",
+    "detail": "Слоновая кость",
+    "kind": "wood",
+    "asset": "glass-insert",
+    "variants": [
+      {
+        "row": 43,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×100",
+        "priceTmt": 125
+      },
+      {
+        "row": 45,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×120",
+        "priceTmt": 125
+      }
+    ],
+    "realImage": "door-09"
+  },
+  {
+    "id": "door-47",
+    "model": "HY38-Зелёный кристалл",
+    "detail": "Орех эмаль №2",
+    "kind": "wood",
+    "asset": "walnut-enamel",
+    "variants": [
+      {
+        "row": 47,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×100",
+        "priceTmt": 80
+      },
+      {
+        "row": 49,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×120",
+        "priceTmt": 80
+      }
+    ],
+    "realImage": "door-10"
+  },
+  {
+    "id": "door-51",
+    "model": "C2003-Зелёный кристалл",
+    "detail": "Дуб Эггер",
+    "kind": "wood",
+    "asset": "egger-oak",
+    "variants": [
+      {
+        "row": 51,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×100",
+        "priceTmt": 80
+      },
+      {
+        "row": 53,
+        "height": 2000,
+        "width": 800,
+        "namedSize": "2040×860×120",
+        "priceTmt": 80
+      }
+    ],
+    "realImage": "door-11"
+  },
+  {
+    "id": "door-55",
+    "model": "GM701",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 55,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 115
+      },
+      {
+        "row": 57,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 115
+      },
+      {
+        "row": 59,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 115
+      },
+      {
+        "row": 207,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 115
+      }
+    ],
+    "realImage": "door-12"
+  },
+  {
+    "id": "door-61",
+    "model": "GM701",
+    "detail": "Полуторная (глухая)",
+    "kind": "steel",
+    "asset": "steel-fixed",
+    "variants": [
+      {
+        "row": 61,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 160
+      },
+      {
+        "row": 63,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 160
+      }
+    ],
+    "realImage": "door-13"
+  },
+  {
+    "id": "door-65",
+    "model": "GM702",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 65,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 105
+      },
+      {
+        "row": 67,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 105
+      },
+      {
+        "row": 69,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 105
+      },
+      {
+        "row": 71,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 105
+      }
+    ],
+    "realImage": "door-14"
+  },
+  {
+    "id": "door-73",
+    "model": "GM702",
+    "detail": "Полуторная (глухая)",
+    "kind": "steel",
+    "asset": "steel-fixed",
+    "variants": [
+      {
+        "row": 73,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 150
+      },
+      {
+        "row": 75,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 150
+      }
+    ],
+    "realImage": "door-15"
+  },
+  {
+    "id": "door-77",
+    "model": "GM703",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 77,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 105
+      },
+      {
+        "row": 79,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 105
+      },
+      {
+        "row": 81,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 105
+      },
+      {
+        "row": 209,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 105
+      }
+    ],
+    "realImage": "door-16"
+  },
+  {
+    "id": "door-83",
+    "model": "GM703",
+    "detail": "Полуторная (в тон)",
+    "kind": "steel",
+    "asset": "steel-matching",
+    "variants": [
+      {
+        "row": 83,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 150
+      },
+      {
+        "row": 85,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 150
+      }
+    ],
+    "realImage": "door-17"
+  },
+  {
+    "id": "door-87",
+    "model": "№117",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 87,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 89,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 91,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 93,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 200
+      }
+    ],
+    "realImage": "door-18"
+  },
+  {
+    "id": "door-95",
+    "model": "№118",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 95,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 97,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 200
+      }
+    ],
+    "realImage": "door-19"
+  },
+  {
+    "id": "door-99",
+    "model": "№118",
+    "detail": "Полуторная",
+    "kind": "steel",
+    "asset": "steel-fixed",
+    "variants": [
+      {
+        "row": 99,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 295
+      },
+      {
+        "row": 101,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 295
+      }
+    ],
+    "realImage": "door-20"
+  },
+  {
+    "id": "door-103",
+    "model": "№119",
+    "detail": "Полуторная",
+    "kind": "steel",
+    "asset": "steel-fixed",
+    "variants": [
+      {
+        "row": 103,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 300
+      },
+      {
+        "row": 105,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 300
+      }
+    ],
+    "realImage": "door-21"
+  },
+  {
+    "id": "door-107",
+    "model": "№127",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 107,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 109,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 111,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 201,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 200
+      }
+    ],
+    "realImage": "door-22"
+  },
+  {
+    "id": "door-113",
+    "model": "№157",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 113,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 115,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 117,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 203,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 200
+      }
+    ],
+    "realImage": "door-23"
+  },
+  {
+    "id": "door-119",
+    "model": "№157",
+    "detail": "Полуторная",
+    "kind": "steel",
+    "asset": "steel-fixed",
+    "variants": [
+      {
+        "row": 119,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 300
+      },
+      {
+        "row": 121,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 300
+      }
+    ],
+    "realImage": "door-24"
+  },
+  {
+    "id": "door-123",
+    "model": "№16",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 123,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 125,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 127,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 205,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 200
+      }
+    ],
+    "realImage": "door-25"
+  },
+  {
+    "id": "door-129",
+    "model": "№197",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 129,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 131,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 133,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Левые",
+        "listedLength": 95,
+        "priceTmt": 200
+      },
+      {
+        "row": 135,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 960,
+        "opening": "Правые",
+        "listedLength": 95,
+        "priceTmt": 200
+      }
+    ],
+    "realImage": "door-26"
+  },
+  {
+    "id": "door-137",
+    "model": "Y01",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 137,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 139,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-27"
+  },
+  {
+    "id": "door-141",
+    "model": "Y02",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 141,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 143,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-28"
+  },
+  {
+    "id": "door-145",
+    "model": "Y03",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 145,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 147,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-29"
+  },
+  {
+    "id": "door-149",
+    "model": "Y04",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 149,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 151,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-30"
+  },
+  {
+    "id": "door-153",
+    "model": "Y06",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 153,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 155,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-31"
+  },
+  {
+    "id": "door-157",
+    "model": "Y06",
+    "detail": "Полуторная (в тон)",
+    "kind": "steel",
+    "asset": "steel-matching",
+    "variants": [
+      {
+        "row": 157,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 260
+      },
+      {
+        "row": 159,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 260
+      }
+    ],
+    "realImage": "door-32"
+  },
+  {
+    "id": "door-161",
+    "model": "Y07",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 161,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 163,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-33"
+  },
+  {
+    "id": "door-165",
+    "model": "Y08",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 165,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 167,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-34"
+  },
+  {
+    "id": "door-169",
+    "model": "Y09",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 169,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 171,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-35"
+  },
+  {
+    "id": "door-173",
+    "model": "Y10",
+    "detail": "Полуторная (в тон)",
+    "kind": "steel",
+    "asset": "steel-matching",
+    "variants": [
+      {
+        "row": 173,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 260
+      },
+      {
+        "row": 175,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 1200,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 260
+      }
+    ],
+    "realImage": "door-36"
+  },
+  {
+    "id": "door-177",
+    "model": "Y10",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 177,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 179,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-37"
+  },
+  {
+    "id": "door-181",
+    "model": "Y12",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 181,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 199,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-38"
+  },
+  {
+    "id": "door-183",
+    "model": "Y13",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 183,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 185,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-39"
+  },
+  {
+    "id": "door-187",
+    "model": "Y13",
+    "detail": "Полуторная (глухая)",
+    "kind": "steel",
+    "asset": "steel-fixed",
+    "variants": [
+      {
+        "row": 187,
+        "height": 2050,
+        "width": 960,
+        "namedWidth": 1200,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 210
+      },
+      {
+        "row": 189,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 210
+      }
+    ],
+    "realImage": "door-40"
+  },
+  {
+    "id": "door-191",
+    "model": "Y14",
+    "detail": "Полуторная (глухая)",
+    "kind": "steel",
+    "asset": "steel-fixed",
+    "variants": [
+      {
+        "row": 191,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 235
+      },
+      {
+        "row": 193,
+        "height": 2050,
+        "width": 1200,
+        "namedWidth": 1200,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 235
+      }
+    ],
+    "realImage": "door-41"
+  },
+  {
+    "id": "door-195",
+    "model": "Y11",
+    "detail": "Одностворчатая",
+    "kind": "steel",
+    "asset": "steel-single",
+    "variants": [
+      {
+        "row": 195,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Правые",
+        "listedLength": 70,
+        "priceTmt": 170
+      },
+      {
+        "row": 197,
+        "height": 2050,
+        "width": 860,
+        "namedWidth": 860,
+        "opening": "Левые",
+        "listedLength": 70,
+        "priceTmt": 170
+      }
+    ],
+    "realImage": "door-42"
+  }
+]
